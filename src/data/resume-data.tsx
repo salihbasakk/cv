@@ -7,24 +7,21 @@ export const RESUME_DATA = {
   location: "Istanbul, Turkey",
   locationLink: "https://www.google.com/maps/place/Istanbul",
   about:
-    "Detail-oriented Software Engineer dedicated to building high-quality products.",
+    "Senior Product Engineer building agentic AI systems, Model Context Protocol (MCP) tooling, and scalable products.",
   summary: (
     <>
-      I’m an experienced software developer with 7+ years of hands-on experience
-      in building scalable, robust, and high-performance systems. I’ve worked
-      across various architectural styles including microservices, monolithic,
-      and serverless infrastructures. My technology stack spans PHP (Symfony),
-      TypeScript, Go, MySQL, MongoDB, Redis, Elasticsearch, Docker, RabbitMQ,
-      AWS, GCP. I’m passionate about clean architecture, system design, and
-      delivering reliable, maintainable solutions that drive real-world value.
-      Over the years, I’ve built production-grade applications using TypeScript
-      and NestJS, and I’m currently deepening my expertise in Go, exploring its
-      simplicity and performance for backend development as part of my ongoing
-      technical growth and personal interest.
+      Senior Product Engineer with 8+ years of hands-on production experience
+      designing and operating high-traffic digital products across global
+      telecommunications, recruitment, and travel. Currently focused on
+      agentic AI workflows, Model Context Protocol (MCP) servers, context
+      engineering, tool-calling interfaces, and production evaluation systems.
+      Experienced across distributed, event-driven, microservice, and
+      serverless architectures—combining deep systems reliability with
+      AI-native product engineering to ship dependable software at scale.
     </>
   ),
   avatarUrl: "https://avatars.githubusercontent.com/u/41720222?v=4",
-  personalWebsiteUrl: "https://salihb.dev",
+  personalWebsiteUrl: "https://www.salihb.dev",
   contact: {
     email: "salih@salihb.dev",
     social: [
@@ -57,60 +54,46 @@ export const RESUME_DATA = {
     {
       company: "eSIM io (Teknasyon)",
       link: "https://esim.io",
-      badges: ["On-site", "PHP", "Symfony", "Golang", "RabbitMQ"],
-      title: "Sr. Software Developer",
+      badges: [
+        "On-site",
+        "Agentic AI",
+        "MCP",
+        "Distributed Systems",
+        "API Orchestration",
+      ],
+      title: "Senior Product Engineer",
       logo: ConsultlyLogo,
       start: "2023",
       end: null,
       description: (
         <>
-          Teknasyon is an innovative technology company providing global eSIM
-          solutions. With a comprehensive eSIM infrastructure and digital
-          services, Teknasyon delivers seamless, secure, and user-friendly
-          mobile connectivity experiences to both individual consumers and
-          enterprise clients. As a leading player in the telecom industry’s
-          digital transformation, Teknasyon offers scalable platforms that
-          accelerate adoption of eSIM technology. The company also supports
-          emerging startups by providing cutting-edge solutions to help them
-          scale globally.
+          Building core platform architecture and AI-native engineering
+          workflows for eSIM io (Teknasyon), a global eSIM connectivity platform
+          serving individual consumers and enterprise clients worldwide.
           <br></br>
           <ul className="list-inside list-disc">
             <li>
-              Designing and developing scalable backend services for the eSIM
-              platform to support dynamic provisioning, activation, and
-              management of eSIM profiles.
+              Designing and shipping agentic AI workflows, custom Model Context
+              Protocol (MCP) servers, agent plugins, and automated review
+              tooling to accelerate product delivery and operational reliability.
             </li>
             <li>
-              Building and maintaining robust API integrations with global
-              telecom operators and SIM providers to enable seamless package
-              retrieval, pricing updates, and subscription management.
+              Architecting scalable core services for dynamic eSIM profile
+              provisioning, activation, and real-time subscription lifecycle
+              management.
             </li>
             <li>
-              Implementing services with latest versions of Symfony and PHP to
-              ensure modularity, high availability and efficient maintenance.
+              Building resilient API orchestration layers with global telecom
+              operators and SIM providers for live package retrieval, pricing
+              updates, and fault-tolerant integrations.
             </li>
             <li>
-              Optimizing system performance and resource usage by leveraging
-              FrankenPHP for asynchronous processing and real-time operations.
+              Engineering high-throughput data modeling, multi-tier caching, and
+              asynchronous processing to keep latency low under peak traffic.
             </li>
             <li>
-              Designing and optimizing complex database schemas and queries on
-              MySQL and MongoDB to handle large-scale subscriber data securely
-              and efficiently.
-            </li>
-            <li>
-              Developing advanced caching strategies with Redis to reduce
-              latency and improve response times in high-traffic environments.
-            </li>
-            <li>
-              Creating and maintaining comprehensive OpenAPI (Swagger)
-              documentation to streamline collaboration between frontend,
-              backend, and third-party integrators.
-            </li>
-            <li>
-              Implementing automated testing and continuous integration
-              workflows using PHPUnit to ensure code quality and reliability in
-              production.
+              Maintaining strict OpenAPI contracts, automated CI quality gates,
+              and production observability across services and agentic tools.
             </li>
           </ul>
         </>
@@ -182,17 +165,18 @@ export const RESUME_DATA = {
     },
   ],
   skills: [
-    "PHP",
-    "Symfony",
-    "Nest.js",
-    "TypeScript",
-    "Golang",
-    "MySQL",
-    "MongoDB",
-    "Elasticsearch",
-    "RabbitMQ",
-    "Redis",
-    "Memcached",
+    "Agentic AI",
+    "AI Agents",
+    "Model Context Protocol (MCP)",
+    "Context Engineering",
+    "Tool Calling",
+    "Agent Skills & Plugins",
+    "RAG",
+    "AI Evals",
+    "Human-in-the-Loop",
+    "Distributed Systems",
+    "API Orchestration",
+    "Event-Driven Architecture",
     "Docker",
     "Kubernetes",
     "AWS",
