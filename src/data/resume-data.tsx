@@ -183,5 +183,39 @@ export const RESUME_DATA = {
     "GCP",
     "Grafana",
   ],
-  projects: [],
+  projects: [
+    {
+      title: "a11y-check-mcp",
+      techStack: [
+        "Open Source",
+        "MCP Server",
+        "Playwright",
+        "WCAG 2.1",
+        "SEO Audit",
+        "CI / CLI",
+      ],
+      description:
+        "Open-source Model Context Protocol (MCP) server & CI CLI with 9 focused tools auditing live URLs and localhost dev servers for WCAG 2.1 AA/AAA accessibility, keyboard traps, SEO, Core Web Vitals, and broken links—returning exact CSS selectors and HTML snippets for AI code-patching.",
+      link: {
+        label: "github.com/salihbasakk/a11y-check-mcp",
+        href: "https://github.com/salihbasakk/a11y-check-mcp",
+      },
+    },
+    {
+      title: "AI Podcast & Audio Reader",
+      techStack: [
+        "AI Product",
+        "Multi-Speaker TTS",
+        "Gemini AI",
+        "Failover Routing",
+        "Client-Side PDF",
+      ],
+      description:
+        "NotebookLM-style two-speaker AI podcast and audiobook studio converting English/Turkish PDFs, articles, and Markdown into multi-speaker episodes and 96 kbps MP3s with Gemini multi-speaker TTS, automatic Edge Neural TTS failover, and auto-chaptering for 100+ page documents.",
+      link: {
+        label: "text-to-speech-flax-five.vercel.app",
+        href: "https://text-to-speech-flax-five.vercel.app",
+      },
+    },
+  ],
 } as const;

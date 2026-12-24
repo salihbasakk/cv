@@ -5,6 +5,7 @@ import { WorkExperience } from "./components/WorkExperience";
 import { Education } from "./components/Education";
 import { Summary } from "./components/Summary";
 import { Skills } from "./components/Skills";
+import { Projects } from "./components/Projects";
 import { Header } from "./components/Header";
 
 export const metadata: Metadata = {
@@ -78,6 +79,8 @@ export default function ResumePage() {
           <Education education={RESUME_DATA.education} />
 
           <Skills skills={RESUME_DATA.skills} />
+
+          <Projects projects={RESUME_DATA.projects} />
         </div>
       </section>
 
