@@ -4,26 +4,27 @@ import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons";
 export const RESUME_DATA = {
   name: "Salih Başak",
   initials: "SB",
-  location: "Istanbul, Turkey",
+  location: "Istanbul, Türkiye",
   locationLink: "https://www.google.com/maps/place/Istanbul",
   about:
-    "Senior Product Engineer building agentic AI systems, Model Context Protocol (MCP) tooling, and scalable products.",
+    "Senior Product Engineer | Agentic AI Systems, MCP Tooling & Distributed Backend",
   summary: (
     <>
-      Senior Product Engineer with 8+ years of hands-on production experience
-      designing and operating high-traffic digital products across global
-      telecommunications, recruitment, and travel. Currently focused on
-      agentic AI workflows, Model Context Protocol (MCP) servers, context
-      engineering, tool-calling interfaces, and production evaluation systems.
-      Experienced across distributed, event-driven, microservice, and
-      serverless architectures—combining deep systems reliability with
-      AI-native product engineering to ship dependable software at scale.
+      Senior Product Engineer with 8+ years of production experience designing
+      and operating high-traffic digital products across global travel,
+      telecommunications, and recruitment. Specializes in scalable backend
+      architectures (PHP/Symfony, distributed systems, microservices,
+      event-driven APIs) while pioneering AI-native engineering—building agentic
+      AI workflows, custom Model Context Protocol (MCP) servers, context
+      engineering pipelines, tool-calling interfaces, and production evaluation
+      systems. Combines deep systems reliability on AWS and GCP with modern
+      AI-assisted development to ship dependable software at scale.
     </>
   ),
   avatarUrl: "https://avatars.githubusercontent.com/u/41720222?v=4",
   personalWebsiteUrl: "https://www.salihb.dev",
   contact: {
-    email: "salih@salihb.dev",
+    email: "salihbasakk@gmail.com",
     social: [
       {
         name: "GitHub",
@@ -44,8 +45,8 @@ export const RESUME_DATA = {
   },
   education: [
     {
-      school: "Yildiz Technical University",
-      degree: "Bachelor's Degree in Mathematical Engineering",
+      school: "Yıldız Technical University",
+      degree: "BSc in Mathematical Engineering",
       start: "2014",
       end: "2019",
     },
@@ -54,81 +55,82 @@ export const RESUME_DATA = {
     {
       company: "eSIM io (Teknasyon)",
       link: "https://esim.io",
-      badges: [
-        "On-site",
-        "Agentic AI",
-        "MCP",
-        "Distributed Systems",
-        "API Orchestration",
-      ],
+      badges: ["Hybrid", "Agentic AI", "MCP", "PHP/Symfony", "FrankenPHP"],
       title: "Senior Product Engineer",
       logo: ConsultlyLogo,
-      start: "2023",
+      start: "Jun 2023",
       end: null,
       description: (
         <>
-          Building core platform architecture and AI-native engineering
-          workflows for eSIM io (Teknasyon), a global eSIM connectivity platform
-          serving individual consumers and enterprise clients worldwide.
+          Architecting core platform services and AI-native engineering
+          workflows for a global eSIM connectivity platform serving individual
+          consumers and enterprise clients worldwide.
           <br></br>
           <ul className="list-inside list-disc">
             <li>
               Designing and shipping agentic AI workflows, custom Model Context
               Protocol (MCP) servers, agent plugins, and automated review
-              tooling to accelerate product delivery and operational reliability.
+              tooling (including Claude-driven processes) to accelerate feature
+              delivery, test generation, refactoring, and operational
+              reliability.
             </li>
             <li>
-              Architecting scalable core services for dynamic eSIM profile
+              Building scalable backend services for dynamic eSIM profile
               provisioning, activation, and real-time subscription lifecycle
               management.
             </li>
             <li>
-              Building resilient API orchestration layers with global telecom
+              Engineering resilient API orchestration layers with global telecom
               operators and SIM providers for live package retrieval, pricing
               updates, and fault-tolerant integrations.
             </li>
             <li>
-              Engineering high-throughput data modeling, multi-tier caching, and
-              asynchronous processing to keep latency low under peak traffic.
+              Improving runtime throughput and latency under peak traffic via
+              modern Symfony architecture, asynchronous processing (FrankenPHP),
+              high-volume data modeling (MySQL, MongoDB), and multi-tier Redis
+              caching.
             </li>
             <li>
-              Maintaining strict OpenAPI contracts, automated CI quality gates,
-              and production observability across services and agentic tools.
+              Maintaining strict OpenAPI (Swagger) contracts, automated CI
+              quality gates (PHPUnit), and production observability across
+              services and agentic tools.
             </li>
           </ul>
         </>
       ),
     },
     {
-      company: "24 Saatte İş",
+      company: "24 Saatte İş (Bonded)",
       link: "https://24saatteis.com",
-      badges: ["On-site", "PHP", "Symfony", "Nest.js", "TypeScript"],
-      title: "Software Developer",
+      badges: ["Remote", "PHP", "Symfony", "TypeScript", "NestJS"],
+      title: "Software Engineer",
       logo: ConsultlyLogo,
-      start: "2021",
-      end: "2023",
+      start: "Aug 2021",
+      end: "Jun 2023",
       description: (
         <>
-          Bonded (24 Saatte İş) is a mobile application that connects employers
-          and job seekers and its tech stack includes PHP, Symfony, TypeScript,
-          NestJs, MySQL, MongoDB, Elasticsearch, React, React Native and AWS.
           <ul className="list-inside list-disc">
             <li>
-              Migrating PHP (Symfony) to Typescript (NestJS) microservices
-              architecture.
+              Led the migration of a monolithic PHP (Symfony) application to a
+              distributed TypeScript (NestJS) microservices architecture for a
+              mobile recruitment platform.
             </li>
             <li>
-              Implementing an event-driven architecture through SQS integration.
+              Designed event-driven communication pipelines using AWS SQS to
+              decouple core services and improve system resilience.
             </li>
             <li>
-              Devising intelligent algorithms for job posting-employee matching
-              using Elasticsearch.
+              Devised Elasticsearch-based matching algorithms to optimize
+              real-time job posting and candidate alignment.
             </li>
             <li>
-              Establishing JWT authentication for microservices across AWS API
-              Gateway. Integrating third-party libraries for NestJS projects,
-              such as Firebase, Twilio, WhatsApp, Stripe and Iyzico.
-              Orchestrating TDD with Cucumber and Jest.
+              Established JWT authentication across microservices via AWS API
+              Gateway and integrated third-party platforms including Firebase,
+              Twilio, WhatsApp, Stripe, and Iyzico.
+            </li>
+            <li>
+              Orchestrated Test-Driven Development (TDD) practices utilizing
+              Cucumber and Jest.
             </li>
           </ul>
         </>
@@ -138,26 +140,30 @@ export const RESUME_DATA = {
       company: "Wingie Enuygun Group",
       link: "https://enuygun.com",
       badges: ["On-site", "PHP", "Symfony", "MySQL", "RabbitMQ"],
-      title: "Software Developer",
+      title: "Software Engineer",
       logo: ConsultlyLogo,
-      start: "2018",
-      end: "2021",
+      start: "Jul 2018",
+      end: "Aug 2021",
       description: (
         <>
           <ul className="list-inside list-disc">
             <li>
-              Active role as a software developer with main focus on PHP with
-              Symfony, MySQL, Redis, Memcached, RabbitMQ, Varnish and
-              Elasticsearch technology.
+              Engineered core backend systems for high-traffic travel platforms
+              using PHP (Symfony), MySQL, Redis, Memcached, RabbitMQ, Varnish,
+              and Elasticsearch.
             </li>
             <li>
-              Worked extensively on the design of various features for the bus
-              tickets.
+              Developed and scaled core product features for bus ticket booking
+              flows under heavy concurrent traffic.
             </li>
             <li>
-              Experience in performance improvements in receiving multiple
-              provider results, development of new APIs for features or mobile
-              application needs and payment gateway integrations.
+              Optimized performance for multi-provider data aggregation engines
+              to significantly reduce response times.
+            </li>
+            <li>
+              Integrated payment gateways and external travel APIs, built
+              RESTful APIs for mobile applications, and launched a scalable user
+              comment and review system.
             </li>
           </ul>
         </>
@@ -165,37 +171,44 @@ export const RESUME_DATA = {
     },
   ],
   skills: [
-    "Agentic AI",
     "AI Agents",
     "Model Context Protocol (MCP)",
     "Context Engineering",
     "Tool Calling",
     "Agent Skills & Plugins",
-    "RAG",
     "AI Evals",
     "Human-in-the-Loop",
+    "Claude",
+    "PHP (Symfony)",
+    "FrankenPHP",
     "Distributed Systems",
-    "API Orchestration",
+    "Microservices",
     "Event-Driven Architecture",
-    "Docker",
-    "Kubernetes",
+    "API Orchestration",
+    "OpenAPI",
+    "MySQL",
+    "MongoDB",
+    "Redis",
+    "Memcached",
+    "Varnish",
+    "Elasticsearch",
+    "RabbitMQ",
     "AWS",
     "GCP",
+    "Docker",
+    "Kubernetes",
     "Grafana",
+    "PHPUnit",
+    "TDD (Jest, Cucumber)",
+    "TypeScript",
+    "NestJS",
   ],
   projects: [
     {
       title: "a11y-check-mcp",
-      techStack: [
-        "Open Source",
-        "MCP Server",
-        "Playwright",
-        "WCAG 2.1",
-        "SEO Audit",
-        "CI / CLI",
-      ],
+      techStack: ["Open Source", "Playwright", "MCP Server", "CI/CLI"],
       description:
-        "Open-source Model Context Protocol (MCP) server & CI CLI with 9 focused tools auditing live URLs and localhost dev servers for WCAG 2.1 AA/AAA accessibility, keyboard traps, SEO, Core Web Vitals, and broken links—returning exact CSS selectors and HTML snippets for AI code-patching.",
+        "Model Context Protocol (MCP) server and CI CLI featuring 9 focused tools that audit live URLs and localhost dev servers for WCAG 2.1 AA/AAA accessibility, keyboard traps, SEO, Core Web Vitals, and broken links—returning exact CSS selectors and HTML snippets for AI code-patching.",
       link: {
         label: "github.com/salihbasakk/a11y-check-mcp",
         href: "https://github.com/salihbasakk/a11y-check-mcp",
@@ -204,9 +217,8 @@ export const RESUME_DATA = {
     {
       title: "AI Podcast & Audio Reader",
       techStack: [
-        "AI Product",
-        "Multi-Speaker TTS",
         "Gemini AI",
+        "Multi-Speaker TTS",
         "Failover Routing",
         "Client-Side PDF",
       ],
