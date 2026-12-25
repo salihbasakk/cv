@@ -55,18 +55,19 @@ export const RESUME_DATA = {
     {
       company: "eSIM io (Teknasyon)",
       link: "https://esim.io",
-      badges: ["Hybrid", "Agentic AI", "MCP", "PHP/Symfony", "FrankenPHP"],
+      badges: ["Hybrid", "Agentic AI", "MCP", "Symfony"],
       title: "Senior Product Engineer",
       logo: ConsultlyLogo,
       start: "Jun 2023",
       end: null,
       description: (
         <>
-          Architecting core platform services and AI-native engineering
-          workflows for a global eSIM connectivity platform serving individual
-          consumers and enterprise clients worldwide.
-          <br></br>
-          <ul className="list-inside list-disc">
+          <p>
+            Architecting core platform services and AI-native engineering
+            workflows for a global eSIM connectivity platform serving individual
+            consumers and enterprise clients worldwide.
+          </p>
+          <ul className="mt-2 list-inside list-disc space-y-1">
             <li>
               Designing and shipping agentic AI workflows, custom Model Context
               Protocol (MCP) servers, agent plugins, and automated review
@@ -102,14 +103,14 @@ export const RESUME_DATA = {
     {
       company: "24 Saatte İş (Bonded)",
       link: "https://24saatteis.com",
-      badges: ["Remote", "PHP", "Symfony", "TypeScript", "NestJS"],
+      badges: ["Remote", "Symfony", "TypeScript", "NestJS"],
       title: "Software Engineer",
       logo: ConsultlyLogo,
       start: "Aug 2021",
       end: "Jun 2023",
       description: (
         <>
-          <ul className="list-inside list-disc">
+          <ul className="list-inside list-disc space-y-1">
             <li>
               Led the migration of a monolithic PHP (Symfony) application to a
               distributed TypeScript (NestJS) microservices architecture for a
@@ -139,14 +140,14 @@ export const RESUME_DATA = {
     {
       company: "Wingie Enuygun Group",
       link: "https://enuygun.com",
-      badges: ["On-site", "PHP", "Symfony", "MySQL", "RabbitMQ"],
+      badges: ["On-site", "PHP", "Symfony", "RabbitMQ"],
       title: "Software Engineer",
       logo: ConsultlyLogo,
       start: "Jul 2018",
       end: "Aug 2021",
       description: (
         <>
-          <ul className="list-inside list-disc">
+          <ul className="list-inside list-disc space-y-1">
             <li>
               Engineered core backend systems for high-traffic travel platforms
               using PHP (Symfony), MySQL, Redis, Memcached, RabbitMQ, Varnish,
@@ -172,25 +173,19 @@ export const RESUME_DATA = {
   ],
   skills: [
     "AI Agents",
-    "Model Context Protocol (MCP)",
+    "MCP",
     "Context Engineering",
     "Tool Calling",
-    "Agent Skills & Plugins",
     "AI Evals",
-    "Human-in-the-Loop",
     "Claude",
     "PHP (Symfony)",
     "FrankenPHP",
     "Distributed Systems",
     "Microservices",
-    "Event-Driven Architecture",
-    "API Orchestration",
     "OpenAPI",
     "MySQL",
     "MongoDB",
     "Redis",
-    "Memcached",
-    "Varnish",
     "Elasticsearch",
     "RabbitMQ",
     "AWS",
@@ -199,7 +194,6 @@ export const RESUME_DATA = {
     "Kubernetes",
     "Grafana",
     "PHPUnit",
-    "TDD (Jest, Cucumber)",
     "TypeScript",
     "NestJS",
   ],
