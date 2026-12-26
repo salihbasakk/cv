@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://www.salihb.dev/salih-basak-cv.pdf",
+      "statusCode": 301
+    }
+  ]
+}
